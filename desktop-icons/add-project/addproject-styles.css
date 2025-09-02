@@ -4,9 +4,9 @@ body {
   margin: 40px;
 }
 
-.main-window {
+.main-window-addp {
     display: flex;
-    width: 480px;
+    width: 500px;
     position: absolute;
     padding: 3px;
     background-color: rgb(8, 49, 217);
@@ -14,12 +14,13 @@ body {
     flex-direction: column;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
-    top: 100px;
-    left: 100px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     
 }
 
-.header-background { /*header background*/
+.header-background-addp { /*header background*/
   background: linear-gradient(
     rgb(0, 88, 238) 0%, 
     rgb(53, 147, 255) 4%, 
@@ -38,7 +39,7 @@ body {
     rgb(0, 48, 146) 100%);
 }
 
-.header-elements {
+.header-elements-addp {
   display: flex;
   align-items: center;
   height: 25px;
@@ -47,13 +48,13 @@ body {
   text-shadow: rgb(0, 0, 0) 1px 1px;
 }
 
-.header-icon {
+.header-icon-addp {
   width: 20px;
   height: 20px;
   margin-right: 5px;
 }
 
-.header-title {
+.header-title-addp {
   flex: 1;
   font-size: 12px;
   font-weight: 700;
@@ -112,11 +113,11 @@ body {
   font-size:12px;
 }
 
-.content {
+.content-addp {
     flex: 1 1 auto;
     padding: 10px;
-    background-color: rgb(255, 255, 255);
-    font-family: "Lucida Console", monospace;
-    font-size: 13px;
+    background-color: rgb(245, 245, 245);
+    font-family: Tahoma, "Noto Sans", sans-serif;
+    font-size: 11px;
     border: 1px solid rgb(150, 171, 255);
 }
